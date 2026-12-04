@@ -123,7 +123,7 @@ microboone_optical_adc_sim:
 
   Duration:     7.25e3
 
-  G4StartTime:  -4.05e6
+  G4StartTime:  -4.0499999e6
 
   LogicPulseAmplitude: 3000
 
